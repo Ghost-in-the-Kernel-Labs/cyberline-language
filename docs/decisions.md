@@ -55,3 +55,17 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | C-049 | A landing is made from a session branch; `main` is never worked on; the commit and the ship are one step | in force | landing |
 | L-001 | Psiberline Language is stamped from Ghost-Core, on the typescript stack | in force | founding |
 | L-002 | The founding dependencies are the stack's four, pinned exactly as Psiberline's; nothing at run time | in force | dependencies |
+| L-003 | This project is the language: it ends at an accepted typed tree, handed over as files | in force | scope |
+| L-004 | The controlled English is EARS | in force | language |
+| L-005 | The corpus here is synthetic, drawn from Solarpunk | in force | corpus |
+| L-006 | The catalogue is JSON files under version control | in force | catalogue |
+| L-007 | No model is in the chain | in force | determinism |
+| L-008 | One domain, solar, until the chain works end to end | in force | scope |
+| L-009 | The proofreader is a hard stop | in force | proofreader |
+| L-010 | A rewrite rule reshapes what is on the page and supplies nothing | in force | rewrite rules |
+| L-011 | A requirement is accepted only when a named person has approved its tree | in force | approval |
+| L-012 | Every quantity carries its unit | in force | units |
+| L-013 | The adopting organisation is never named in this repository | in force | data boundary |
+| L-014 | The repository stays as it is, with no licence file, until ownership is settled | in force | licence |
+| L-015 | No machine-checked proof | in force | verification |
+| L-016 | No core decision is refused | in force | method |
