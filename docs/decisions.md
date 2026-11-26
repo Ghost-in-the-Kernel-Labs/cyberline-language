@@ -54,3 +54,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | C-048 | A tune-up commit falls due every twenty-fifth commit | in force | tune-up cadence |
 | C-049 | A landing is made from a session branch; `main` is never worked on; the commit and the ship are one step | in force | landing |
 | L-001 | Psiberline Language is stamped from Ghost-Core, on the typescript stack | in force | founding |
+| L-002 | The founding dependencies are the stack's four, pinned exactly as Psiberline's; nothing at run time | in force | dependencies |

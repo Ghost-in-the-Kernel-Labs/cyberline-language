@@ -21,3 +21,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: the files it opened, in order.
 - **Complaints**: what slowed or misled it.
 - **Suggestions**: what it would change.
+
+### 2026-11-26 · 0.2, the stack wired · Fable
+
+- **Task**: TODO 0.2.
+- **Opened**: `docs/HANDOFF.md`, `stacks/typescript/README.md`, `package.json`, Psiberline's `package.json` and J-003.
+- **Complaints**: none
+- **Suggestions**: none
