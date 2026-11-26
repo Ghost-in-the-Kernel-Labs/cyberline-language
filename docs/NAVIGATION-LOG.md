@@ -35,3 +35,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/GHOST-IN-THE-KERNEL.md`, Psiberline's section of the same name, Psiberline's `VISION.md` at ea45c8b.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-26 · 0.3, the roadmap and TODO · Fable
+
+- **Task**: TODO 0.3.
+- **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, Psiberline's roadmap at ea45c8b and today.
+- **Complaints**: none
+- **Suggestions**: none
