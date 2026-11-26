@@ -6,13 +6,16 @@ shrinks to a ten-line header and the decisions it produced live in `theGhost.md`
 plan as a chain: the open items, in order, with the checks copied; `docs/DONE.md` is what is
 finished.
 
-<!-- STAMP: a project stamped from this template replaces everything below the principles with its
-own plan, and keeps the shape: principles P-nn, settled facts F-nn with sources, what is deliberately
-not built, the meta-architecture table, then phases. -->
-
 ## 1. The product in three sentences
 
-STAMP: Psiberline Language, in three sentences, with the thesis to hold and the thesis to refuse.
+Psiberline Language turns a solar software requirement into controlled English (EARS), checks it against an
+ontology, has a named person approve it, and hands it on as a typed tree for the compiler. The thesis to hold: every
+triaged ticket can leave behind a checked, approved statement of intent, made by a chain with no model in it that
+gives the same bytes every time. The thesis to refuse: that a rule may supply what a ticket left out; what the page
+does not say, a person says.
+
+`VISION.md` is the long form: where this project sits beside Psiberline, the compiler; the six stages; the
+catalogue, the language, triage, approval and the data boundary. This file is the plan that builds it.
 
 ## 2. Principles
 
@@ -36,14 +39,48 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **P-12 Cloud-primary.** Nothing requires the maintainer's own machine (AGT-01).
 - **P-13 CI minutes are spent by hand** (C-032).
 - **P-14 Core checks run with nothing installed.** Python 3 standard library, `-I` (C-022).
+- **P-15 No model in the chain.** Every stage is a rule set, a parser or a checker; the chain runs to its end with
+  no model available (`VISION.md` section 10).
+- **P-16 The same input gives the same bytes.** The same text, rule version and ontology version; every stage's
+  output is held by a golden compared byte for byte.
+- **P-17 A rule supplies nothing.** A rewrite rule reshapes what is on the page; a missing trigger, actor, unit or
+  value leaves the sentence as written and flagged.
+- **P-18 The proofreader is a hard stop.** Nothing moves on from a file that is not clean.
+- **P-19 A person approves; a tool checks.** No requirement is accepted without a named person's approval of its
+  tree.
+- **P-20 The typed tree is the contract** with the compiler, in a format with a version.
+- **P-21 Findings before output.** A tree that fails a check is a finding before any file is written, never a note
+  beside one.
+- **P-22 Nothing an employer or a customer gave enters this repository** (C-033): the corpus here is synthetic.
+- **P-23 No abstraction before its second use** (C-002): one domain, solar, until the chain works end to end.
 
 
 ## 3. Settled facts
 
 | Id | Fact | Source | Implication |
 | --- | --- | --- | --- |
+| F-01 | This project is the language; the compiler is Psiberline, in its own repository. | Ghost, 2026-11-26; Psiberline's P-021 | Nothing here composes a test or writes code for an application. |
+| F-02 | The handover is JSON files in a format with a version. | `VISION.md` section 4 | Neither project imports the other. Which repository holds the format is Ghost's to say (`docs/HANDOFF.md`). |
+| F-03 | The controlled English is EARS. | Ghost, 2026-11-26 | The grammar's invariants are EARS's patterns (1.4). |
+| F-04 | The corpus is synthetic, written from Solarpunk. | Ghost, 2026-11-26 | P-22; no real requirement is available here. |
+| F-05 | The catalogue is JSON files under version control. | Ghost, 2026-11-26 | No database; the catalogue's history is the repository's. |
+| F-06 | The stack is TypeScript, with four development dependencies and none at run time. | Ghost, 2026-11-26; L-002 | A new dependency is a decision of Ghost's (C-034). |
+| F-07 | The chain holds no model. | Ghost, 2026-11-26 | P-15; `docs/modules.json` forbids a model client's import. |
+| F-08 | No machine-checked proof. | Ghost, 2026-11-26 | Checks, goldens and mutation; no proof assistant. |
+| F-09 | The first slice is "read 50 panels of type A", then "read 10 more of type B". | `VISION.md` section 16 | Phase 1's items. |
+| F-10 | The work is built here and carried into the adopting organisation's environment. | Ghost, 2026-11-26 | Phase 5; the corpus made there stays there. |
 
 ## 4. What is deliberately not built
+
+- **A stage that is a model.**
+- **A rule set that converts all English.** What no rule matches, a person rewrites.
+- **A rule that supplies a missing trigger, actor, unit or value.**
+- **A compiler.** No test, no test plan, no fixture: Psiberline's.
+- **A connector to a ticket tracker.** A ticket is a file; how it reaches one is the adopter's environment's.
+- **A database, a server or a hosted service.** Files, commands and a gate.
+- **An editor or a plug-in for one.** The proofreader is a command first; its second use decides the rest (P-23).
+- **Machine-checked proof.**
+- **A general requirements tool.** One domain, solar.
 
 ## 5. The meta-architecture
 
@@ -75,3 +112,73 @@ The core's table, copied from Ghost-Core when this project was stamped; add this
 - 0.4 the contract and the leaf module
 - 0.5 the founding decisions, Ghost's (agents cannot author Ghost's decisions; a builder that reports "waiting on Ghost" has done its job)
 - 0.6 Tune-up pass 0
+
+### Phase 1: the first slice, one requirement from plain English to an accepted tree
+
+"Read 50 panels of type A" from a written requirement to an accepted tree handed over, in miniature; then "read 10
+more of type B" by the same path with nothing new written. Every stage exists, each as small as the slice allows.
+
+- 1.1 The corpus: A handful of synthetic requirements written from Solarpunk's own, each a source artifact with an id, listed in a manifest a test holds to the folder; nothing from an employer (P-22).
+- 1.2 The catalogue's records: Requirement, acceptance criterion, criterion link, source artifact, decision, constraint, dependency, evidence, revision; a status and a supersedes on a requirement; the provenance on every record. JSON files, read and checked, with a planted break for each rule.
+- 1.3 The ontology, four assets and one measurement: Plant, site, pad, panel and how they contain one another; voltage with its unit and range; the operation read. A file a check holds: every word a requirement may use.
+- 1.4 The grammar and the parser for two patterns: EARS's patterns as numbered invariants of the contract; a tokenizer and a parser for the two the slice needs (the plain "the system shall" and the event-driven "when"), giving a typed tree; a golden per sentence.
+- 1.5 The proofreader: A command: a sentence that is not EARS, a word the ontology lacks, a unit that does not resolve, each named with the rule it broke, the file and the line; exit 1 on any; goldens for its output.
+- 1.6 The first rewrite rule: One pattern of plain English rewritten to EARS, the rule's id recorded on the result; a sentence no rule matches left as written and flagged. The conversion rate printed for the corpus.
+- 1.7 The checks on the tree: Unit compatibility, asset identity and range, each a finding before any output; a quantity with no unit is a fault.
+- 1.8 Approval: A named person's approval of a typed tree as a record: who, when, and the bytes approved. A tree changed after its approval is no longer approved.
+- 1.9 The handover: An accepted requirement written as one JSON file in the tree format: the tree, its criteria, its provenance, its approver, its class, the ontology's version and the format's. Open question, Ghost's: which repository holds the format's definition; this vision says this one, and Psiberline's Phase 1 writes a v0 by hand before this item is built.
+- 1.10 The trace: From an accepted tree back to its source passage, each rule that touched it and the person who approved it, as a command and a golden.
+- 1.11 Tune-up pass 1
+
+### Phase 2: triage
+
+The front of the chain as a person uses it: a batch of tickets in, records and flags out (`VISION.md` sections 5
+and 8).
+
+- 2.1 The ticket as a source artifact: the fields a ticket has (title, body, kind, links), read from a file; the
+  corpus grows to tickets of every class in section 8 of the vision.
+- 2.2 Classification by rule: the nine classes, the class carried on the handover; a ticket no rule classifies goes
+  to a person, counted.
+- 2.3 Requirements and acceptance criteria split out of a ticket into separate records, linked many to many.
+- 2.4 Duplicates and near-duplicates named: two tickets that give the same typed tree.
+- 2.5 The triage report: per ticket, its class, its records, its flags and what a person must rewrite; a golden.
+- 2.6 The measures: conversion rate, flags per ticket, person-rewrites per ticket, written by a run a test repeats.
+- 2.7 Tune-up pass 2
+
+### Phase 3: the catalogue over time
+
+- 3.1 Supersession: a requirement that replaces another names it; a superseded requirement is no longer handed
+  over, and says what replaced it.
+- 3.2 Revisions: every change to a record is a later revision; the catalogue at any commit can be rebuilt.
+- 3.3 Dependencies between requirements, carried on the handover.
+- 3.4 Contradiction: two accepted requirements whose trees cannot both hold are a finding that stops both.
+- 3.5 Evidence: a test result, a measurement or an approval attached to the record it supports.
+- 3.6 The link to code: a change that closes a ticket names it; where none does, the absence is listed.
+- 3.7 A query command: what requires this asset, what a requirement depends on, who approved it.
+- 3.8 Tune-up pass 3
+
+### Phase 4: the language grows
+
+- 4.1 The remaining EARS patterns: state-driven, unwanted behaviour, optional feature, and their combinations.
+- 4.2 The ontology's second ring: inverter, tracker, string; current, power, energy, irradiance; units and
+  conversions between them.
+- 4.3 Operations with meaning: what reading a measurement is; what calculating performance is, as a definition a
+  check can apply.
+- 4.4 Symbol tables: a word resolved against the assets it may belong to, and a reference that resolves to none
+  flagged.
+- 4.5 Constraints as their own records: access control, measurement range, asset identity, each checked on the
+  tree.
+- 4.6 The rule set grown from the corpus: each rule a pattern, a rewrite, a version and its tests; a rule's change
+  shown by the goldens it moves.
+- 4.7 The proofreader's messages reviewed against a person's rewrites: what a person needed to be told.
+- 4.8 A change to the tree format made on purpose: the version moved here, the compiler's pin moved there, and a
+  tree of the old version refused or read by a rule that says which.
+- 4.9 Tune-up pass 4
+
+### Phases 5 and 6 (outline; items are numbered when the phase before is built)
+
+- **Phase 5: carried over.** The tools packaged so they run in the adopting organisation's environment with nothing
+  from here but this repository; a first batch of real tickets there as a test of the design, its measures
+  (`VISION.md` section 12) kept there; what may come back here settled with that organisation first.
+- **Phase 6: the proofreader where a person writes.** Its second use, if the first weeks on real tickets ask for
+  one: the same checks beside the text as it is written.

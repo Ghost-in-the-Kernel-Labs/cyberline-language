@@ -22,6 +22,8 @@ nothing installed. The stack's gate needs npm 11 or newer and a session's contai
 0. Confirm `VISION.md`'s wording: the language half of the vision you approved on 2026-11-26, rewritten to stand alone (J-003).
 1. Confirm L-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Psiberline's P-002 and the agent's choice (J-002).
 
+2. Which repository holds the tree format's definition. `VISION.md` section 4 says this one, with Psiberline pinning the version it accepts; Psiberline's Phase 1 (its 1.1) writes a v0 by hand before this project's 1.9 is built. Until you say, 1.9's goldens conform to Psiberline's v0 where it exists (J-004).
+
 ## Overrides to remove once past the cooldown
 
 Each holds a version the founding lockfile would have brought in younger than seven days to the highest version of
