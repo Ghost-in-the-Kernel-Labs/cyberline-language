@@ -8,3 +8,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-002 | The stack wired: Psiberline's four pins and overrides, the gate green with no file of the starter changed (0.2) | feature | `J-000-099.md` |
 | J-003 | The vision and this project's ghost: the language half of the vision Ghost approved (0.1) | direction | `J-000-099.md` |
 | J-004 | The roadmap: the language phases Psiberline gave up, re-cut to end at the handover (0.3) | direction | `J-000-099.md` |
+| J-005 | The founding decisions re-made from Psiberline's: fourteen, Ghost's rulings, the wording to confirm | decision | `J-000-099.md` |

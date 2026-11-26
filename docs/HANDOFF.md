@@ -24,6 +24,14 @@ nothing installed. The stack's gate needs npm 11 or newer and a session's contai
 
 2. Which repository holds the tree format's definition. `VISION.md` section 4 says this one, with Psiberline pinning the version it accepts; Psiberline's Phase 1 (its 1.1) writes a v0 by hand before this project's 1.9 is built. Until you say, 1.9's goldens conform to Psiberline's v0 where it exists (J-004).
 
+3. Confirm L-003 to L-016, your rulings of 2026-11-26 re-made here from Psiberline's P-005 to P-021 in the agent's wording (J-005); and say which of Psiberline's seven language decisions (its P-005, P-006, P-007, P-012, P-013, P-014, P-015) are withdrawn there now that they are held here. TODO 0.5 closes on your word.
+4. Ownership with the adopting organisation, and whether rules and ontology entries learned there may return here (L-014; `VISION.md` section 11).
+5. This repository's default branch on GitHub is the founding session's branch, pushed first; set it to `main` in the repository's settings (a session's proxy refuses settings).
+
+## What is next
+
+TODO 0.4, the contract and the leaf module: `docs/CONTRACT.md`'s first invariants are the seven mechanisms of "This project's ghost" (`docs/GHOST-IN-THE-KERNEL.md`), numbered. Then 0.5 on Ghost's word, tune-up pass 0, and Phase 1 from 1.1, the corpus.
+
 ## Overrides to remove once past the cooldown
 
 Each holds a version the founding lockfile would have brought in younger than seven days to the highest version of
