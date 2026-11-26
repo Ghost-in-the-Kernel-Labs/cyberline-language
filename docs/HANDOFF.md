@@ -19,6 +19,7 @@ nothing installed. The stack's gate needs npm 11 or newer and a session's contai
 
 ## For Ghost: waiting on you
 
+0. Confirm `VISION.md`'s wording: the language half of the vision you approved on 2026-11-26, rewritten to stand alone (J-003).
 1. Confirm L-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Psiberline's P-002 and the agent's choice (J-002).
 
 ## Overrides to remove once past the cooldown
