@@ -28,3 +28,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/HANDOFF.md`, `stacks/typescript/README.md`, `package.json`, Psiberline's `package.json` and J-003.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-26 · 0.1, the vision and this project's ghost · Fable
+
+- **Task**: TODO 0.1.
+- **Opened**: `docs/GHOST-IN-THE-KERNEL.md`, Psiberline's section of the same name, Psiberline's `VISION.md` at ea45c8b.
+- **Complaints**: none
+- **Suggestions**: none

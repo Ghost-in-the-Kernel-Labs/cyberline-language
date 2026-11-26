@@ -6,3 +6,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | --- | --- | --- | --- |
 | J-001 | Psiberline Language stamped from Ghost-Core | direction | `J-000-099.md` |
 | J-002 | The stack wired: Psiberline's four pins and overrides, the gate green with no file of the starter changed (0.2) | feature | `J-000-099.md` |
+| J-003 | The vision and this project's ghost: the language half of the vision Ghost approved (0.1) | direction | `J-000-099.md` |

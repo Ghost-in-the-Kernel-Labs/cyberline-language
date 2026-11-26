@@ -74,26 +74,36 @@ evidence when the implementation no longer agrees with its foundations.
 
 ## This project's ghost
 
-<!-- STAMP: replace this section. Name the loss this project is built against, in a paragraph,
-and the mechanisms by which the kernel remembers it, as a list that cites the contract and the
-decisions. The parents' sections are the examples; each is the philosophy pointed at a different
-loss. -->
+The loss Psiberline Language is built against is the meaning of a ticket. A ticket is written once,
+by someone who knew what was wanted, in whatever words came to hand that day. It is tested, closed
+and filed. Six months on, nobody can say what it required: the words are loose, the terms were
+never defined, the unit was understood and not written, and the person has moved on. And when a
+model is asked to say what the ticket meant, there is a second loss: a reading nobody approved and
+nobody can reproduce.
 
-Every project built this way has a loss of its own, and this section names it. The parents:
+So the kernel remembers by these means, each cited to `VISION.md` until the contract (TODO 0.4)
+numbers it as an invariant:
 
-- **Suite Builder**: a test suite written by a tool whose reasons for each test would be gone by
-  the time the suite failed; so every generated test says where it came from, and the Suite IR
-  holds every decision a suite needs as plain data read back from the output.
-- **Katana**: a COBOL program whose authors have been gone for decades; so what the code does and
-  what it means are two artifacts (the Semantic IR and the Intent IR), and a proof ledger links
-  them, hash-chained, so a person's confirmation survives a rebuild.
-- **Employee Evaluator**: turnover, the ordinary loss, in a product that measures the philosophy
-  in other people's code; so every score is traced to a fact with evidence and a confidence.
-- **Neon Rain**: the forgotten search, a loss that happens in weeks to the person who caused it:
-  how many configurations were tried before this one looked good; so the trials file is
-  append-only and its count deflates every reported number.
+- **A requirement is written in a language a parser accepts.** Controlled English (EARS), against
+  an ontology that defines every word and every unit (`VISION.md` section 7).
+- **Nothing unclear moves on.** The proofreader marks a sentence that is not EARS, a word the
+  ontology does not know and a unit that does not resolve, and names the rule broken; it is a hard
+  stop (`VISION.md` section 7.4).
+- **A rule supplies nothing.** A rewrite rule reshapes what is on the page; what the page does not
+  say, a person says (`VISION.md` section 7.4).
+- **A named person approves the reading.** The checks show a tree is well formed; only a person
+  says it is what was wanted (`VISION.md` section 9).
+- **Every record keeps where it came from.** From the accepted tree back to the source passage, the
+  rule or person that produced it and the person who approved it (`VISION.md` section 6).
+- **No model is in the chain.** The same input, rule version and ontology version give the same
+  bytes (`VISION.md` section 10; `docs/modules.json`, MOD-03).
+- **Nothing an employer or a customer gave enters this repository** (C-033; `VISION.md` section 11).
 
-A project whose section is still this list has not yet said what it is for.
+The lie to expect here has two shapes. The first is a sentence that conforms and says nothing: it
+parses, every word resolves, and it is not what the ticket's author wanted; that is the reason for
+the named approval, and the reason an approval made in seconds is a number to watch. The second is
+a conversion that is claimed: a rule counted as having rewritten a sentence when it supplied a
+trigger, an actor or a value the page did not hold.
 
 ## What it asks of a project's own code
 
