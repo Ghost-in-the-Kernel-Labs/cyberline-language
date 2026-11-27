@@ -11,3 +11,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-005 | The founding decisions re-made from Cyberline's: fourteen, Ghost's rulings, the wording to confirm | decision | `J-000-099.md` |
 | J-006 | Renamed: Psiberline Language is Cyberline Language, in every file | direction | `J-000-099.md` |
 | J-007 | The shape report: the corpus says which kinds of requirement recur (L-018) | direction | `J-000-099.md` |
+| J-008 | What can be built before a real ticket exists, and the rule that only the repository survives (L-019) | direction | `J-000-099.md` |

@@ -186,3 +186,31 @@ and 8).
   (`VISION.md` section 12) kept there; what may come back here settled with that organisation first.
 - **Phase 6: the proofreader where a person writes.** Its second use, if the first weeks on real tickets ask for
   one: the same checks beside the text as it is written.
+
+## 7. While no real ticket exists: the low-risk work, in order
+
+A draft, for Ghost's confirmation (J-008). No real ticket and no real code is available where this project is built, and
+none may enter this repository (C-033). The work below proves the machinery and does not depend on what real
+tickets say; the work under "Waits" is a guess until they exist, and is left alone. The further a project goes on
+invented material, the more of it is a guess: when the list below is done, the next step is the adopting
+organisation's environment, not more invented corpus.
+
+Only what is in this repository survives the journey there (L-019): each item below ends with its code, its checks,
+its decisions and its journal entry landed here.
+
+### Safe now
+
+1. Phase 0's open items: the contract's invariants (0.4), Ghost's word on the founding decisions (0.5), tune-up pass 0 (0.6).
+2. Phase 1 whole (1.1 to 1.11): the first slice proves the mechanism whatever the tickets later say.
+3. *Draft, not yet in the chain:* the joined check. The handover files of 1.9 compile in Cyberline unchanged, held by a test in each project against the same two files.
+4. Phase 2 whole (2.1 to 2.8): triage's structure does not depend on a ticket's wording. *Draft:* the synthetic tickets of 2.1 are written badly on purpose (a missing unit, a vague trigger, a duplicate, a contradiction, two requirements in one sentence), each kind listed in the manifest, so the proofreader and triage are tried against the faults real tickets have.
+5. Phase 3, except the real linking of 3.6: supersession, revisions, dependencies, contradiction, evidence and the query command are structure. 3.6's mechanism is built; what it finds waits.
+6. From Phase 4: the remaining EARS patterns (4.1), the ontology's second ring from Solarpunk (4.2), symbol tables (4.4), constraints as records (4.5).
+7. *Draft:* the first step of Phase 5, the packaging: a clean clone runs the whole chain on the synthetic corpus with nothing from outside this repository, held by a test.
+
+### Waits on real tickets or real code
+
+- **The rule set's growth (4.6) and the review of the proofreader's messages (4.7).** A rule grows from a sentence a person had to rewrite; rules written against invented tickets fit invented phrasing. One rule (1.6) proves the mechanism; no more are written here.
+- **Every measure's value.** Conversion rate, approval time and cycle time on a corpus its builder wrote say nothing. The run that prints them is built; the numbers are the pilot's.
+- **The adopting organisation's own words.** Its assets, units and ranges enter the ontology there.
+- **The pilot and what follows it (Phase 5 after packaging, Phase 6).**
