@@ -1,6 +1,6 @@
-# Psiberline Language
+# Cyberline Language
 
-The first half of the Psiberline chain: it turns solar software requirements into controlled English (EARS), checks them against an ontology, has a person approve them, and hands each on as a typed tree for the compiler, with no AI in the chain.
+The first half of the Cyberline chain: it turns solar software requirements into controlled English (EARS), checks them against an ontology, has a person approve them, and hands each on as a typed tree for the compiler, with no AI in the chain.
 
 ## Status
 

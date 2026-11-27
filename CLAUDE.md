@@ -1,6 +1,6 @@
-# Psiberline Language: for an agent working in this repository
+# Cyberline Language: for an agent working in this repository
 
-The first half of the Psiberline chain: it turns solar software requirements into controlled English (EARS), checks them against an ontology, has a person approve them, and hands each on as a typed tree for the compiler, with no AI in the chain. Stamped from Ghost-Core cd69c5f; the checks are Python 3 standard library and run with nothing installed.
+The first half of the Cyberline chain: it turns solar software requirements into controlled English (EARS), checks them against an ontology, has a person approve them, and hands each on as a typed tree for the compiler, with no AI in the chain. Stamped from Ghost-Core cd69c5f; the checks are Python 3 standard library and run with nothing installed.
 
 ## Where to start: find the task's row
 

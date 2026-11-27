@@ -5,9 +5,11 @@ Read `CLAUDE.md` first, then this. `TODO.md` is the chain in order; `docs/DONE.m
 ## Where the project stands (2026-11-26)
 
 Stamped from Ghost-Core cd69c5f and wired on the day Ghost split one effort in two (L-001, L-002): this project is the
-language, the first half of the chain; Psiberline (`Ghost-in-the-Kernel-Labs/psiberline`) is the compiler. The full
+language, the first half of the chain; Cyberline (`Ghost-in-the-Kernel-Labs/cyberline`) is the compiler. The full
 gate passes, mutation included. The session that founded it ran in a container that no longer exists: everything it
-made is in this repository, Psiberline's and Ghost-Core's.
+made is in this repository, Cyberline's and Ghost-Core's.
+
+Renamed on 2026-11-27 (L-017, J-006): this project was Psiberline Language. If `Ghost-in-the-Kernel-Labs/cyberline-language` does not answer, the repository has not been renamed yet and the address is `Ghost-in-the-Kernel-Labs/psiberline-language`.
 
 ## Starting a session cold
 
@@ -20,11 +22,11 @@ nothing installed. The stack's gate needs npm 11 or newer and a session's contai
 ## For Ghost: waiting on you
 
 0. Confirm `VISION.md`'s wording: the language half of the vision you approved on 2026-11-26, rewritten to stand alone (J-003).
-1. Confirm L-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Psiberline's P-002 and the agent's choice (J-002).
+1. Confirm L-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline's P-002 and the agent's choice (J-002).
 
-2. Which repository holds the tree format's definition. `VISION.md` section 4 says this one, with Psiberline pinning the version it accepts; Psiberline's Phase 1 (its 1.1) writes a v0 by hand before this project's 1.9 is built. Until you say, 1.9's goldens conform to Psiberline's v0 where it exists (J-004).
+2. Which repository holds the tree format's definition. `VISION.md` section 4 says this one, with Cyberline pinning the version it accepts; Cyberline's Phase 1 (its 1.1) writes a v0 by hand before this project's 1.9 is built. Until you say, 1.9's goldens conform to Cyberline's v0 where it exists (J-004).
 
-3. Confirm L-003 to L-016, your rulings of 2026-11-26 re-made here from Psiberline's P-005 to P-021 in the agent's wording (J-005); and say which of Psiberline's seven language decisions (its P-005, P-006, P-007, P-012, P-013, P-014, P-015) are withdrawn there now that they are held here. TODO 0.5 closes on your word.
+3. Confirm L-003 to L-016, your rulings of 2026-11-26 re-made here from Cyberline's P-005 to P-021 in the agent's wording (J-005); and say which of Cyberline's seven language decisions (its P-005, P-006, P-007, P-012, P-013, P-014, P-015) are withdrawn there now that they are held here. TODO 0.5 closes on your word.
 4. Ownership with the adopting organisation, and whether rules and ontology entries learned there may return here (L-014; `VISION.md` section 11).
 5. This repository's default branch on GitHub is the founding session's branch, pushed first; set it to `main` in the repository's settings (a session's proxy refuses settings).
 
@@ -35,7 +37,7 @@ TODO 0.4, the contract and the leaf module: `docs/CONTRACT.md`'s first invariant
 ## Overrides to remove once past the cooldown
 
 Each holds a version the founding lockfile would have brought in younger than seven days to the highest version of
-its major older than that (J-002); they are Psiberline's list. A tune-up removes one when its newer version is past
+its major older than that (J-002); they are Cyberline's list. A tune-up removes one when its newer version is past
 the cooldown; removed, the newer version comes in by `docs/DEPENDENCY-REVIEW.md` like any update. The three Babel keys
 are scoped to the 8.1 line, since the lockfile also holds 8.0.10 of each.
 

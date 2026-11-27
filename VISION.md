@@ -1,9 +1,9 @@
-# Psiberline Language: Vision and Product Thesis
+# Cyberline Language: Vision and Product Thesis
 
 **Status:** Written from the vision Ghost approved on 2026-11-26 and his split of that day; for Ghost's confirmation. Aspirational, not a statement of implemented capability
 **Implementation language:** TypeScript
-**Repository:** https://github.com/Ghost-in-the-Kernel-Labs/psiberline-language
-**Sibling:** Psiberline, the compiler (https://github.com/Ghost-in-the-Kernel-Labs/psiberline)
+**Repository:** https://github.com/Ghost-in-the-Kernel-Labs/cyberline-language
+**Sibling:** Cyberline, the compiler (https://github.com/Ghost-in-the-Kernel-Labs/cyberline)
 
 ---
 
@@ -11,8 +11,8 @@
 
 On 2026-11-26 Ghost split one effort into two projects, at the point where a requirement's typed tree is handed over.
 
-- **Psiberline Language, this project,** owns everything up to an accepted requirement: the corpus, the catalogue, the ontology, the grammar and its parser, the proofreader, the rewrite rules, the checks on what a requirement means, a person's approval, and triage.
-- **Psiberline, the compiler,** starts from an accepted requirement and composes tests from verified fixtures.
+- **Cyberline Language, this project,** owns everything up to an accepted requirement: the corpus, the catalogue, the ontology, the grammar and its parser, the proofreader, the rewrite rules, the checks on what a requirement means, a person's approval, and triage.
+- **Cyberline, the compiler,** starts from an accepted requirement and composes tests from verified fixtures.
 
 This project is built first. It has to be worth running if the compiler never arrives.
 
@@ -30,14 +30,14 @@ It is not:
 
 - A model that reads a ticket and says what it meant.
 - A rule set that claims to convert all English. What no rule matches, a person rewrites.
-- A compiler. It makes no test and no code; that is Psiberline's.
+- A compiler. It makes no test and no code; that is Cyberline's.
 - A general requirements tool. One domain, utility-scale solar, until the chain works end to end.
 - A ticket tracker, or a connector to one, in this repository.
 
 ## 4. Where it sits
 
 ```
-ticket ──► triage ──► controlled English ──► proofreader ──► checks ──► approval ──► accepted typed tree ──► Psiberline
+ticket ──► triage ──► controlled English ──► proofreader ──► checks ──► approval ──► accepted typed tree ──► Cyberline
            (classify,   (rewrite rules,        (not EARS,      (units,     (a named      (JSON, versioned)      (compiler)
             split)       a person for the       unknown word)   assets,     person)
                          rest)                                  ranges)
@@ -173,7 +173,7 @@ A fast result that hides an ambiguity is a failure. A slower one that exposes it
 
 ## 13. Reuse and governance
 
-This project is a sibling of Psiberline, the compiler, and of Suite Builder. It shares Psiberline's stack and its four development dependencies, and no code. Governance comes from Ghost-Core, from which this repository is stamped.
+This project is a sibling of Cyberline, the compiler, and of Suite Builder. It shares Cyberline's stack and its four development dependencies, and no code. Governance comes from Ghost-Core, from which this repository is stamped.
 
 ## 14. Principles
 

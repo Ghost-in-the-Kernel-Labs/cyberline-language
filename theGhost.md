@@ -1,4 +1,4 @@
-# theGhost.md: every decision Psiberline Language stands on
+# theGhost.md: every decision Cyberline Language stands on
 
 The layer beneath the comments. Each decision has a number (C-001), what was decided, why, what
 holds it (a test, a document, a file), who decided and when, a status, and the decisions it
@@ -554,11 +554,11 @@ how work is done, then how the repository is kept.
 
 ---
 
-## Psiberline Language's own decisions
+## Cyberline Language's own decisions
 
 The core decisions above are inherited (Core C-001 to C-049); this project's begin at L-001.
 
-### L-001: Psiberline Language is stamped from Ghost-Core, on the typescript stack
+### L-001: Cyberline Language is stamped from Ghost-Core, on the typescript stack
 - **Decision:** This project is built the Ghost in the Kernel way, inheriting Core C-001 to C-049 as its baseline, on the typescript stack (`stacks/typescript/README.md`). Its decision prefix is L-.
 - **Why:** The template holds what four projects converged on; a project refuses a core decision with one of its own that names it, never by editing the core entry.
 - **Held by:** `test/test_ghost.py`, `stacks/typescript/PRESENT`, `docs/LINEAGE.md`.
@@ -567,20 +567,20 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **See also:** Core C-008
 - **subject:** founding
 
-### L-002: The founding dependencies are the stack's four, pinned exactly as Psiberline's; nothing at run time
-- **Decision:** This project has four development dependencies and no other: `vitest` 4.1.12 (the unit tests and the fast loop), `typescript` 7.0.2 (the type check), `knip` 6.46.1 (no unused file, export or dependency) and `@stryker-mutator/core` 10.1.1 (mutation, by its command runner). Each is pinned to an exact version, the same versions as Psiberline, the compiler (its P-002). The product has no dependency at run time. A version the founding lockfile would have brought in younger than seven days is held to the version before it by an override, listed in `docs/HANDOFF.md` until it is removed.
+### L-002: The founding dependencies are the stack's four, pinned exactly as Cyberline's; nothing at run time
+- **Decision:** This project has four development dependencies and no other: `vitest` 4.1.12 (the unit tests and the fast loop), `typescript` 7.0.2 (the type check), `knip` 6.46.1 (no unused file, export or dependency) and `@stryker-mutator/core` 10.1.1 (mutation, by its command runner). Each is pinned to an exact version, the same versions as Cyberline, the compiler (its P-002). The product has no dependency at run time. A version the founding lockfile would have brought in younger than seven days is held to the version before it by an override, listed in `docs/HANDOFF.md` until it is removed.
 - **Why:** These are the four the TypeScript stack's rule table names (C-018). The two halves of one chain on the same versions are updated together and reviewed once. Nothing at run time: the chain is a parser and its checks, and every package it does not have is one that cannot change its output or reach it through the supply chain (C-034).
 - **Held by:** `package.json`, `package-lock.json`, `docs/REVIEWED-VERSIONS.md` (a baseline row for each pin), `stacks/typescript/gate.sh` (the cooldown, the audit).
-- **Source:** Ghost, 2026-11-26, in chat: the repository made for this project and given to the agent to stamp, after the same four were pinned in Psiberline at his word that day. The versions are the agent's choice, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: the repository made for this project and given to the agent to stamp, after the same four were pinned in Cyberline at his word that day. The versions are the agent's choice, for Ghost to confirm.
 - **Status:** in force
 - **See also:** C-018, C-034, C-035
 - **subject:** dependencies
 
 ### L-003: This project is the language: it ends at an accepted typed tree, handed over as files
-- **Decision:** Psiberline Language owns everything up to an accepted requirement: the corpus, the catalogue, the ontology, the grammar and its parser, the proofreader, the rewrite rules, the checks on the tree, approval and triage. It makes no test and no code for an application; those are Psiberline's, the compiler's. Each accepted requirement is handed over as a JSON file in a format with a version, and neither project imports the other.
+- **Decision:** Cyberline Language owns everything up to an accepted requirement: the corpus, the catalogue, the ontology, the grammar and its parser, the proofreader, the rewrite rules, the checks on the tree, approval and triage. It makes no test and no code for an application; those are Cyberline's, the compiler's. Each accepted requirement is handed over as a JSON file in a format with a version, and neither project imports the other.
 - **Why:** Each half has to be worth running if the other never arrives, and a language built from QA work gathers its corpus before a compiler can use it.
 - **Held by:** `VISION.md` (sections 1, 4), `docs/ROADMAP.md` (F-01, F-02, section 4). The handover is TODO 1.9.
-- **Source:** Ghost, 2026-11-26, in chat: "this effort could actually be split between two projects. The first project devoted to the formalized language, and getting a corpus of examples via doing qa. The second project is devoted to the compiler." and the repository he made for it that day. Psiberline's P-021 is the same split from the other side. The wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: "this effort could actually be split between two projects. The first project devoted to the formalized language, and getting a corpus of examples via doing qa. The second project is devoted to the compiler." and the repository he made for it that day. Cyberline's P-021 is the same split from the other side. The wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** scope
@@ -589,7 +589,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Requirements are written in EARS (Easy Approach to Requirements Syntax): its sentence patterns are the only shapes a requirement may take. EARS fixes a sentence's shape; the ontology and the typed tree give it meaning.
 - **Why:** A requirement has to be formal by its form for a parser to accept it, and EARS is small enough for a person to write by hand and a proofreader to check.
 - **Held by:** `VISION.md` (section 7.1), `docs/ROADMAP.md` (F-03), `src/leaf/pattern.ts` (the five patterns). The grammar and its parser are TODO 1.4.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-005; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-005; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** language
@@ -598,7 +598,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Everything in this repository is built and proven on synthetic requirements written from Solarpunk's own. No ticket, requirement, code or anything made from them that an employer or a customer gave enters it. The corpus that QA work produces is made in the adopting organisation's environment and stays there.
 - **Why:** The real requirements are not available here and are not this repository's to hold (C-033); a project of Ghost's own in the same domain gives requirements with code that passed.
 - **Held by:** `VISION.md` (section 11), `docs/ROADMAP.md` (P-22, F-04). The corpus and its manifest are TODO 1.1.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-006; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-006; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** corpus
@@ -607,7 +607,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Requirements and what belongs to them are stored as JSON files in the repository. There is no database and nothing to host.
 - **Why:** A record's history is then the repository's history, a change is a diff a person can read, and nothing runs anywhere but in a session (AGT-01).
 - **Held by:** `VISION.md` (section 6), `docs/ROADMAP.md` (F-05). The records and their reader are TODO 1.2.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-007; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-007; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** catalogue
@@ -616,7 +616,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Every stage from a ticket to an accepted tree is a rule set, a parser or a checker. The same input, rule version and ontology version give the same bytes, and the chain runs to its end with no model available. A model may help write a part, which is then reviewed and committed as ordinary code, or suggest a rewrite to a person; it is never a stage.
 - **Why:** A reading nobody can reproduce is a reading nobody approved, which is the loss this project is built against.
 - **Held by:** `docs/modules.json` (MOD-03 forbids a model client's import), `VISION.md` (section 10), `docs/ROADMAP.md` (P-15, P-16).
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-008; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-008; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** determinism
@@ -625,7 +625,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** The ontology, the grammar and the rules are for utility-scale solar software. A second domain is not started until the whole chain works on the first.
 - **Why:** An abstraction is extracted at its second use (C-002).
 - **Held by:** `VISION.md` (section 3), `docs/ROADMAP.md` (P-23).
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-010; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-010; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** scope
@@ -634,7 +634,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Nothing moves past the proofreader until the file it read is clean. There is no override and no warning that lets a sentence through.
 - **Why:** A sentence let through with a warning is the vague requirement the chain exists to stop, with a record that someone saw it.
 - **Held by:** `VISION.md` (section 7.4), `docs/ROADMAP.md` (P-18). The proofreader is TODO 1.5.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-012; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-012; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** proofreader
@@ -643,7 +643,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** A rewrite rule may reorder and reword what a sentence already says into EARS. It never supplies a trigger, an actor, a unit or a value the sentence did not state; a sentence with such a gap is flagged for a person.
 - **Why:** What a ticket leaves out is not on the page to be rewritten; a rule that fills it in is guessing what was meant, which is the thesis this project refuses.
 - **Held by:** `VISION.md` (section 7.4), `docs/ROADMAP.md` (P-17). The first rule is TODO 1.6.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-013; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-013; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** rewrite rules
@@ -652,7 +652,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** Every accepted requirement carries the name of the person who approved its typed tree, and one without it is never handed over. This holds on the synthetic corpus as well.
 - **Why:** The checks show a tree is well formed; only a person's approval shows the reading is what was wanted. Exercised from the first slice, the step is built before real requirements depend on it.
 - **Held by:** `VISION.md` (section 9), `docs/ROADMAP.md` (P-19). Approval is TODO 1.8.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-014; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-014; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** approval
@@ -661,7 +661,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** A number in a requirement is written with a unit the ontology defines. A bare number is a proofreader fault; no measurement has a default unit.
 - **Why:** A default is a value the sentence did not state, and a wrong unit assumed silently is a defect no test made from the same reading can catch.
 - **Held by:** `VISION.md` (section 7.2). The ontology is TODO 1.3 and the unit check TODO 1.7.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-015; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-015; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** units
@@ -670,16 +670,16 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** No file, comment, commit message or record in this repository names the organisation the chain is built for. It is "the adopting organisation".
 - **Why:** The repository is public, and who the work is for is theirs to say.
 - **Held by:** `VISION.md` (section 11). No check holds it.
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-017; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-017; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** data boundary
 
 ### L-014: The repository stays as it is, with no licence file, until ownership is settled
 - **Decision:** No licence is chosen and the repository's visibility is not changed until Ghost and the adopting organisation have settled who owns what.
-- **Why:** Ghost, 2026-11-26, of Psiberline before the split: "The license for now is going to be as is until ownership is settled." A licence chosen first would settle part of that question alone.
+- **Why:** Ghost, 2026-11-26, of Cyberline before the split: "The license for now is going to be as is until ownership is settled." A licence chosen first would settle part of that question alone.
 - **Held by:** `docs/HANDOFF.md` ("For Ghost", the ownership item). No check holds it.
-- **Source:** Ghost, 2026-11-26, in chat; re-made here from Psiberline's P-018, for Ghost to confirm that it holds for this repository too.
+- **Source:** Ghost, 2026-11-26, in chat; re-made here from Cyberline's P-018, for Ghost to confirm that it holds for this repository too.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** licence
@@ -688,16 +688,25 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** This project builds no proofs in Lean or any other proof assistant. A tree is verified by type and meaning checks, goldens and mutation. Proof is taken up only by a new decision of Ghost's.
 - **Why:** Ghost, 2026-11-26: "Lets remove lean proofs from the roadmap. If we can do it without them, we will."
 - **Held by:** `docs/ROADMAP.md` (F-08, section 4).
-- **Source:** Ghost, 2026-11-26, in chat; re-made here from Psiberline's P-020.
+- **Source:** Ghost, 2026-11-26, in chat; re-made here from Cyberline's P-020.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** verification
 
 ### L-016: No core decision is refused
-- **Decision:** Psiberline Language keeps every decision of the Core line as stamped. Its own decisions add to them and replace none.
+- **Decision:** Cyberline Language keeps every decision of the Core line as stamped. Its own decisions add to them and replace none.
 - **Why:** The stamp's decisions are the method; nothing in this project's domain argues with one.
 - **Held by:** `theGhost.md` (the Core line, unchanged from the stamp).
-- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Psiberline's P-019; the wording is the agent's, for Ghost to confirm.
+- **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-019; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
 - **See also:** L-001
 - **subject:** method
+
+### L-017: The project is named Cyberline Language; it was Psiberline Language
+- **Decision:** This project, the language, is Cyberline Language, and its sibling, the compiler, is Cyberline. Every file here says so, earlier journal entries and decisions included; the former name stands only in this decision, in the journal entry of the renaming, and inside words of Ghost's quoted as he said them. The decision prefix stays L-.
+- **Why:** Ghost's word, with no reason given; a reason is his to add.
+- **Held by:** `CLAUDE.md`, `README.md`, `package.json` (the name), `docs/SUPPLY-CHAIN.md` (the line that says whose repository this is). No check holds it.
+- **Source:** Ghost, 2026-11-27, in chat: "Lets rename both projects from psiberline to cyberline. I can rename the repo parts."
+- **Status:** in force
+- **See also:** L-001, L-003
+- **subject:** name

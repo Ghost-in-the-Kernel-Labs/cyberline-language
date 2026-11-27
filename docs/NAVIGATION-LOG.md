@@ -25,20 +25,20 @@ An entry is `### <date> · <task> · <model>` and these lines:
 ### 2026-11-26 · 0.2, the stack wired · Fable
 
 - **Task**: TODO 0.2.
-- **Opened**: `docs/HANDOFF.md`, `stacks/typescript/README.md`, `package.json`, Psiberline's `package.json` and J-003.
+- **Opened**: `docs/HANDOFF.md`, `stacks/typescript/README.md`, `package.json`, Cyberline's `package.json` and J-003.
 - **Complaints**: none
 - **Suggestions**: none
 
 ### 2026-11-26 · 0.1, the vision and this project's ghost · Fable
 
 - **Task**: TODO 0.1.
-- **Opened**: `docs/GHOST-IN-THE-KERNEL.md`, Psiberline's section of the same name, Psiberline's `VISION.md` at ea45c8b.
+- **Opened**: `docs/GHOST-IN-THE-KERNEL.md`, Cyberline's section of the same name, Cyberline's `VISION.md` at ea45c8b.
 - **Complaints**: none
 - **Suggestions**: none
 
 ### 2026-11-26 · 0.3, the roadmap and TODO · Fable
 
 - **Task**: TODO 0.3.
-- **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, Psiberline's roadmap at ea45c8b and today.
+- **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, Cyberline's roadmap at ea45c8b and today.
 - **Complaints**: none
 - **Suggestions**: none
