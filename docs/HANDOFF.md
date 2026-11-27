@@ -11,6 +11,8 @@ made is in this repository, Cyberline's and Ghost-Core's.
 
 Renamed on 2026-11-27 (L-017, J-006): this project was Psiberline Language. Ghost renamed the repositories the same day: this one is `Ghost-in-the-Kernel-Labs/cyberline-language` (private) and the compiler's is `Ghost-in-the-Kernel-Labs/cyberline` (public); the old addresses redirect.
 
+Only what is in this repository survives the transfer to the adopting organisation (L-019): write what is meant to last here, never only in a chat or a shared document. What to build while no real ticket exists, and what to leave, is `docs/ROADMAP.md` section 7 (a draft, for Ghost).
+
 ## Starting a session cold
 
 Clone; `git config user.name Ghost` and the email in `CLAUDE.md`; a session branch before the first edit

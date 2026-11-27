@@ -71,3 +71,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | L-016 | No core decision is refused | in force | method |
 | L-017 | The project is named Cyberline Language; it was Psiberline Language | in force | name |
 | L-018 | The catalogue's shapes are counted, and the count goes to the compiler | in force | corpus |
+| L-019 | Only what is in the repository survives | in force | data boundary |
