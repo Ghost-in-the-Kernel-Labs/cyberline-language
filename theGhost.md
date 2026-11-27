@@ -668,7 +668,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 
 ### L-013: The adopting organisation is never named in this repository
 - **Decision:** No file, comment, commit message or record in this repository names the organisation the chain is built for. It is "the adopting organisation".
-- **Why:** The repository is public, and who the work is for is theirs to say.
+- **Why:** Who the work is for is theirs to say, whoever can read this repository; the compiler's is public.
 - **Held by:** `VISION.md` (section 11). No check holds it.
 - **Source:** Ghost, 2026-11-26, in chat: ruled for the one effort before he split it in two that day, and re-made here from Cyberline's P-017; the wording is the agent's, for Ghost to confirm.
 - **Status:** in force
