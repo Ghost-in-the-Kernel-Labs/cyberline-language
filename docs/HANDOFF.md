@@ -9,7 +9,7 @@ language, the first half of the chain; Cyberline (`Ghost-in-the-Kernel-Labs/cybe
 gate passes, mutation included. The session that founded it ran in a container that no longer exists: everything it
 made is in this repository, Cyberline's and Ghost-Core's.
 
-Renamed on 2026-11-27 (L-017, J-006): this project was Psiberline Language. If `Ghost-in-the-Kernel-Labs/cyberline-language` does not answer, the repository has not been renamed yet and the address is `Ghost-in-the-Kernel-Labs/psiberline-language`.
+Renamed on 2026-11-27 (L-017, J-006): this project was Psiberline Language. Ghost renamed the repositories the same day: this one is `Ghost-in-the-Kernel-Labs/cyberline-language` (private) and the compiler's is `Ghost-in-the-Kernel-Labs/cyberline` (public); the old addresses redirect.
 
 ## Starting a session cold
 
