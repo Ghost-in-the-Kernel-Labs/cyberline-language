@@ -74,7 +74,7 @@ evidence when the implementation no longer agrees with its foundations.
 
 ## This project's ghost
 
-The loss Psiberline Language is built against is the meaning of a ticket. A ticket is written once,
+The loss Cyberline Language is built against is the meaning of a ticket. A ticket is written once,
 by someone who knew what was wanted, in whatever words came to hand that day. It is tested, closed
 and filed. Six months on, nobody can say what it required: the words are loose, the terms were
 never defined, the unit was understood and not written, and the person has moved on. And when a

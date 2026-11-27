@@ -22,7 +22,7 @@ Check: `docs/CONTRACT.md` renamed and its first invariants written; `docs/module
 
 ### 0.5 The founding decisions
 
-Check: `theGhost.md` holds Ghost's founding decisions for Psiberline Language, a decision for each core decision it refuses among them, each with Ghost as its Source. Agents cannot author Ghost's decisions: an agent drafts the questions for Ghost in `docs/HANDOFF.md`, and a builder that reports "waiting on Ghost" has done its job.
+Check: `theGhost.md` holds Ghost's founding decisions for Cyberline Language, a decision for each core decision it refuses among them, each with Ghost as its Source. Agents cannot author Ghost's decisions: an agent drafts the questions for Ghost in `docs/HANDOFF.md`, and a builder that reports "waiting on Ghost" has done its job.
 
 ### 0.6 Tune-up pass 0
 
@@ -64,7 +64,7 @@ Check: an approval is a catalogue record naming a person, a date and the hash of
 
 ### 1.9 The handover
 
-Check: a command writes each accepted requirement as one JSON file holding its typed tree, its acceptance criteria, its provenance, its approver, its class, the ontology's version and the tree format's version; a requirement that is not accepted is never written, with a planted break; the files for "read 50 panels of type A" and "read 10 more of type B" are goldens, byte for byte, and written twice are the same bytes; the format's definition is in the repository Ghost names (the open question in `docs/HANDOFF.md`), and where Psiberline already holds a v0 the goldens here conform to it.
+Check: a command writes each accepted requirement as one JSON file holding its typed tree, its acceptance criteria, its provenance, its approver, its class, the ontology's version and the tree format's version; a requirement that is not accepted is never written, with a planted break; the files for "read 50 panels of type A" and "read 10 more of type B" are goldens, byte for byte, and written twice are the same bytes; the format's definition is in the repository Ghost names (the open question in `docs/HANDOFF.md`), and where Cyberline already holds a v0 the goldens here conform to it.
 
 ### 1.10 The trace
 

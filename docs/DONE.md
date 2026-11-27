@@ -7,7 +7,7 @@ cite it. Each line: the item, the date, the journal entries, and its check with 
 
 ### 0.1 This project's ghost, named
 
-Done 2026-11-26 (J-003). Check: `docs/GHOST-IN-THE-KERNEL.md`'s "This project's ghost" section replaced by Psiberline Language's; the STAMP comment gone ✓ (landed after 0.2, through the gate, with `VISION.md`; J-002 says why)
+Done 2026-11-26 (J-003). Check: `docs/GHOST-IN-THE-KERNEL.md`'s "This project's ghost" section replaced by Cyberline Language's; the STAMP comment gone ✓ (landed after 0.2, through the gate, with `VISION.md`; J-002 says why)
 
 ### 0.2 The stack wired
 
@@ -15,4 +15,4 @@ Done 2026-11-26 (J-002). Check: `stacks/typescript/gate.sh` runs green under its
 
 ### 0.3 The roadmap and TODO filled
 
-Done 2026-11-26 (J-004). Check: `docs/ROADMAP.md` §1 to §6 written for Psiberline Language (its STAMP line gone, Phase 1 planned in §6) and `TODO.md` holds Phase 1's items in order, each with its Check line, ending with its tune-up pass. ✓
+Done 2026-11-26 (J-004). Check: `docs/ROADMAP.md` §1 to §6 written for Cyberline Language (its STAMP line gone, Phase 1 planned in §6) and `TODO.md` holds Phase 1's items in order, each with its Check line, ending with its tune-up pass. ✓

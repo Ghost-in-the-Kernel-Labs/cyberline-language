@@ -8,13 +8,13 @@ finished.
 
 ## 1. The product in three sentences
 
-Psiberline Language turns a solar software requirement into controlled English (EARS), checks it against an
+Cyberline Language turns a solar software requirement into controlled English (EARS), checks it against an
 ontology, has a named person approve it, and hands it on as a typed tree for the compiler. The thesis to hold: every
 triaged ticket can leave behind a checked, approved statement of intent, made by a chain with no model in it that
 gives the same bytes every time. The thesis to refuse: that a rule may supply what a ticket left out; what the page
 does not say, a person says.
 
-`VISION.md` is the long form: where this project sits beside Psiberline, the compiler; the six stages; the
+`VISION.md` is the long form: where this project sits beside Cyberline, the compiler; the six stages; the
 catalogue, the language, triage, approval and the data boundary. This file is the plan that builds it.
 
 ## 2. Principles
@@ -59,7 +59,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 
 | Id | Fact | Source | Implication |
 | --- | --- | --- | --- |
-| F-01 | This project is the language; the compiler is Psiberline, in its own repository. | Ghost, 2026-11-26; Psiberline's P-021 | Nothing here composes a test or writes code for an application. |
+| F-01 | This project is the language; the compiler is Cyberline, in its own repository. | Ghost, 2026-11-26; Cyberline's P-021 | Nothing here composes a test or writes code for an application. |
 | F-02 | The handover is JSON files in a format with a version. | `VISION.md` section 4 | Neither project imports the other. Which repository holds the format is Ghost's to say (`docs/HANDOFF.md`). |
 | F-03 | The controlled English is EARS. | Ghost, 2026-11-26 | The grammar's invariants are EARS's patterns (1.4). |
 | F-04 | The corpus is synthetic, written from Solarpunk. | Ghost, 2026-11-26 | P-22; no real requirement is available here. |
@@ -75,7 +75,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **A stage that is a model.**
 - **A rule set that converts all English.** What no rule matches, a person rewrites.
 - **A rule that supplies a missing trigger, actor, unit or value.**
-- **A compiler.** No test, no test plan, no fixture: Psiberline's.
+- **A compiler.** No test, no test plan, no fixture: Cyberline's.
 - **A connector to a ticket tracker.** A ticket is a file; how it reaches one is the adopter's environment's.
 - **A database, a server or a hosted service.** Files, commands and a gate.
 - **An editor or a plug-in for one.** The proofreader is a command first; its second use decides the rest (P-23).
@@ -126,7 +126,7 @@ more of type B" by the same path with nothing new written. Every stage exists, e
 - 1.6 The first rewrite rule: One pattern of plain English rewritten to EARS, the rule's id recorded on the result; a sentence no rule matches left as written and flagged. The conversion rate printed for the corpus.
 - 1.7 The checks on the tree: Unit compatibility, asset identity and range, each a finding before any output; a quantity with no unit is a fault.
 - 1.8 Approval: A named person's approval of a typed tree as a record: who, when, and the bytes approved. A tree changed after its approval is no longer approved.
-- 1.9 The handover: An accepted requirement written as one JSON file in the tree format: the tree, its criteria, its provenance, its approver, its class, the ontology's version and the format's. Open question, Ghost's: which repository holds the format's definition; this vision says this one, and Psiberline's Phase 1 writes a v0 by hand before this item is built.
+- 1.9 The handover: An accepted requirement written as one JSON file in the tree format: the tree, its criteria, its provenance, its approver, its class, the ontology's version and the format's. Open question, Ghost's: which repository holds the format's definition; this vision says this one, and Cyberline's Phase 1 writes a v0 by hand before this item is built.
 - 1.10 The trace: From an accepted tree back to its source passage, each rule that touched it and the person who approved it, as a command and a golden.
 - 1.11 Tune-up pass 1
 

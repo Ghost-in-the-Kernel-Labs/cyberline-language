@@ -53,8 +53,8 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | C-047 | A gate step starts its tool directly, never through a launcher | in force | stacks |
 | C-048 | A tune-up commit falls due every twenty-fifth commit | in force | tune-up cadence |
 | C-049 | A landing is made from a session branch; `main` is never worked on; the commit and the ship are one step | in force | landing |
-| L-001 | Psiberline Language is stamped from Ghost-Core, on the typescript stack | in force | founding |
-| L-002 | The founding dependencies are the stack's four, pinned exactly as Psiberline's; nothing at run time | in force | dependencies |
+| L-001 | Cyberline Language is stamped from Ghost-Core, on the typescript stack | in force | founding |
+| L-002 | The founding dependencies are the stack's four, pinned exactly as Cyberline's; nothing at run time | in force | dependencies |
 | L-003 | This project is the language: it ends at an accepted typed tree, handed over as files | in force | scope |
 | L-004 | The controlled English is EARS | in force | language |
 | L-005 | The corpus here is synthetic, drawn from Solarpunk | in force | corpus |
@@ -69,3 +69,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | L-014 | The repository stays as it is, with no licence file, until ownership is settled | in force | licence |
 | L-015 | No machine-checked proof | in force | verification |
 | L-016 | No core decision is refused | in force | method |
+| L-017 | The project is named Cyberline Language; it was Psiberline Language | in force | name |
