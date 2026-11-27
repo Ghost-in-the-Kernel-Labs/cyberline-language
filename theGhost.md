@@ -710,3 +710,12 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** L-001, L-003
 - **subject:** name
+
+### L-018: The catalogue's shapes are counted, and the count goes to the compiler
+- **Decision:** This project reports the shapes of the requirements it has parsed, with how often each recurs: a shape is a typed tree with its inputs taken out. The report is a file the compiler reads; its fixtures are built for the most frequent shapes first (Cyberline's P-023). A requirement is counted once it parses; it need not be approved to be counted, and is never handed over until it is.
+- **Why:** The kinds of requirement that recur are found from a corpus, not chosen ahead, and this project is the one that holds the corpus in a form that can be compared.
+- **Held by:** `docs/ROADMAP.md` (Phase 2, item 2.7). No check holds it until 2.7 is built.
+- **Source:** Ghost, 2026-11-27, in chat: "There will need to be a large corpus of jira tickets until general types of requirements can be found. Once types of requirements are found, then fixtures can be built on those types", and "Yes to both" of the agent's two changes (this report in the triage phase; the compiler's fixture library taking its build order from it). The word shape and the wording are the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** L-003
+- **subject:** corpus

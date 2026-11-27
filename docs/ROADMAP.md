@@ -143,7 +143,11 @@ and 8).
 - 2.4 Duplicates and near-duplicates named: two tickets that give the same typed tree.
 - 2.5 The triage report: per ticket, its class, its records, its flags and what a person must rewrite; a golden.
 - 2.6 The measures: conversion rate, flags per ticket, person-rewrites per ticket, written by a run a test repeats.
-- 2.7 Tune-up pass 2
+- 2.7 The shape report: a requirement's shape is its typed tree with its inputs taken out (which asset, how many,
+  what unit, what limit); a command counts the catalogue's shapes and writes each with its count and its
+  requirements, most frequent first, as a file the compiler reads to order its fixture library (L-018). Counting
+  needs a parsed tree and no approval; only an accepted tree is handed over. A golden.
+- 2.8 Tune-up pass 2
 
 ### Phase 3: the catalogue over time
 
