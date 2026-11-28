@@ -72,3 +72,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | L-017 | The project is named Cyberline Language; it was Psiberline Language | in force | name |
 | L-018 | The catalogue's shapes are counted, and the count goes to the compiler | in force | corpus |
 | L-019 | Only what is in the repository survives | in force | data boundary |
+| L-020 | Tickets arrive as Jira search pages; the reader is here and the fetch is not | in force | ticket input |

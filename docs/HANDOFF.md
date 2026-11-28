@@ -31,6 +31,7 @@ nothing installed. The stack's gate needs npm 11 or newer and a session's contai
 3. Confirm L-003 to L-016, your rulings of 2026-11-26 re-made here from Cyberline's P-005 to P-021 in the agent's wording (J-005); and say which of Cyberline's seven language decisions (its P-005, P-006, P-007, P-012, P-013, P-014, P-015) are withdrawn there now that they are held here. TODO 0.5 closes on your word.
 4. Ownership with the adopting organisation, and whether rules and ontology entries learned there may return here (L-014; `VISION.md` section 11).
 5. This repository's default branch on GitHub is the founding session's branch, pushed first; set it to `main` in the repository's settings (a session's proxy refuses settings).
+6. Confirm L-020's wording: tickets arrive as Jira Cloud search pages, read here; the fetch, with read-only access, is the adopter's; a CSV export is the fallback if access is refused (J-009).
 
 ## What is next
 

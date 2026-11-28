@@ -728,3 +728,12 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** L-003, L-005
 - **subject:** data boundary
+
+### L-020: Tickets arrive as Jira search pages; the reader is here and the fetch is not
+- **Decision:** A ticket reaches this project as a file holding one page of a Jira Cloud issue search (REST API v3, `/rest/api/3/search/jql`), as the API returned it. This repository holds the reader that turns such a page into ticket source artifacts, by rule, and the synthetic tickets written in the same shape. It holds no fetcher, no address, no token and no query: the fetch runs in the adopting organisation's environment with read-only access. A reader of a file in a tracker's response shape is not a connector to the tracker; the connector `VISION.md` section 3 rules out is the part that talks to it. Read access to that API is assumed; a CSV export from Jira's search screen is the fallback, and a second reader for it would be a new decision.
+- **Why:** Ghost's word, with the reason the agent gave: modelling the ticket on the API's own shape tests the step from Jira to a ticket file on synthetic tickets before a real one exists, and keeps the network, the credential and the adopter's data on the adopter's side.
+- **Held by:** `docs/ROADMAP.md` (F-11, section 4, item 2.1, section 7). No check holds it until 2.1 is built.
+- **Source:** Ghost, 2026-11-27, in chat: "Yes draft that and update that item. Let's assume we will get api read access.", in answer to the agent's proposal that 2.1's ticket format follow Jira's fields and the synthetic tickets be written as Jira API responses. The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** L-003, L-018, L-019
+- **subject:** ticket input
