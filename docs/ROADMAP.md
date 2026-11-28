@@ -69,6 +69,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 | F-08 | No machine-checked proof. | Ghost, 2026-11-26 | Checks, goldens and mutation; no proof assistant. |
 | F-09 | The first slice is "read 50 panels of type A", then "read 10 more of type B". | `VISION.md` section 16 | Phase 1's items. |
 | F-10 | The work is built here and carried into the adopting organisation's environment. | Ghost, 2026-11-26 | Phase 5; the corpus made there stays there. |
+| F-11 | Read access to the adopting organisation's Jira Cloud REST API is assumed; tickets arrive as pages of its issue search. | Ghost, 2026-11-27; L-020 | Item 2.1 reads that shape. Should access be refused, a CSV export from Jira's search screen is the fallback, and a second reader is a new decision. |
 
 ## 4. What is deliberately not built
 
@@ -76,7 +77,9 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **A rule set that converts all English.** What no rule matches, a person rewrites.
 - **A rule that supplies a missing trigger, actor, unit or value.**
 - **A compiler.** No test, no test plan, no fixture: Cyberline's.
-- **A connector to a ticket tracker.** A ticket is a file; how it reaches one is the adopter's environment's.
+- **A connector to a ticket tracker.** A ticket is a file; how it reaches one is the adopter's environment's. The
+  file's shape is a page of Jira Cloud's issue search, and its reader is built here; the fetch, its address, its token
+  and its query are not (L-020).
 - **A database, a server or a hosted service.** Files, commands and a gate.
 - **An editor or a plug-in for one.** The proofreader is a command first; its second use decides the rest (P-23).
 - **Machine-checked proof.**
@@ -135,8 +138,17 @@ more of type B" by the same path with nothing new written. Every stage exists, e
 The front of the chain as a person uses it: a batch of tickets in, records and flags out (`VISION.md` sections 5
 and 8).
 
-- 2.1 The ticket as a source artifact: the fields a ticket has (title, body, kind, links), read from a file; the
-  corpus grows to tickets of every class in section 8 of the vision.
+- 2.1 The ticket as a source artifact, read from a Jira search page (L-020): a ticket file is one page of a Jira
+  Cloud issue search (`/rest/api/3/search/jql`) as the API returned it. A reader turns each issue into a source
+  artifact: its key, title (summary), body (description), kind (issue type: a source field, never the triage class
+  of 2.2), status, labels, components, links (issue links by type and direction, and the parent), created and updated,
+  and the acceptance-criteria field where the site has one. A mapping file names the field ids, since a custom
+  field's id differs on every site; a mapped field an issue lacks is read empty, never guessed. The description is
+  Atlassian Document Format (ADF), a JSON tree, and is turned into text by rule, one rule per node type; an unknown
+  node type is a finding naming the issue and the node's path, never dropped. Issues are written in key order, so the
+  same pages give the same bytes in any order; a key that arrives twice across pages is a finding (the search's page
+  tokens have been reported to repeat a page). The synthetic tickets are written as such pages, and the corpus grows
+  to tickets of every class in section 8 of the vision.
 - 2.2 Classification by rule: the nine classes, the class carried on the handover; a ticket no rule classifies goes
   to a person, counted.
 - 2.3 Requirements and acceptance criteria split out of a ticket into separate records, linked many to many.
@@ -182,7 +194,8 @@ and 8).
 ### Phases 5 and 6 (outline; items are numbered when the phase before is built)
 
 - **Phase 5: carried over.** The tools packaged so they run in the adopting organisation's environment with nothing
-  from here but this repository; a first batch of real tickets there as a test of the design, its measures
+  from here but this repository; the fetch from the adopter's Jira written there (a read-only token, a query, the
+  pages saved as 2.1 reads them), since its address and its credential are the adopter's (L-020); a first batch of real tickets there as a test of the design, its measures
   (`VISION.md` section 12) kept there; what may come back here settled with that organisation first.
 - **Phase 6: the proofreader where a person writes.** Its second use, if the first weeks on real tickets ask for
   one: the same checks beside the text as it is written.
@@ -203,7 +216,7 @@ its decisions and its journal entry landed here.
 1. Phase 0's open items: the contract's invariants (0.4), Ghost's word on the founding decisions (0.5), tune-up pass 0 (0.6).
 2. Phase 1 whole (1.1 to 1.11): the first slice proves the mechanism whatever the tickets later say.
 3. *Draft, not yet in the chain:* the joined check. The handover files of 1.9 compile in Cyberline unchanged, held by a test in each project against the same two files.
-4. Phase 2 whole (2.1 to 2.8): triage's structure does not depend on a ticket's wording. *Draft:* the synthetic tickets of 2.1 are written badly on purpose (a missing unit, a vague trigger, a duplicate, a contradiction, two requirements in one sentence), each kind listed in the manifest, so the proofreader and triage are tried against the faults real tickets have.
+4. Phase 2 whole (2.1 to 2.8): triage's structure does not depend on a ticket's wording. *Draft:* the synthetic tickets of 2.1 are written badly on purpose (a missing unit, a vague trigger, a duplicate, a contradiction, two requirements in one sentence), each kind listed in the manifest, so the proofreader and triage are tried against the faults real tickets have. *Draft check for 2.1*, copied to `TODO.md` when Phase 2 is chained (L-020): `corpus/tickets/` holds at least two synthetic Jira search pages whose issues cover every class of `VISION.md` section 8 and each fault above; a reader turns them into one ticket source artifact per issue, in key order, held by a golden compared byte for byte, and the pages read twice or in the other order give the same bytes; a mapping file names the field ids, the acceptance-criteria field among them, and an issue that lacks a mapped field is read with it empty; the ADF converter has a rule and a golden for each node type it accepts (paragraph, heading, bullet and ordered list, task list, table, code block, hard break, mention, inline card); planted breaks for an unknown node type (a finding naming the key and the node's path), a key repeated across pages (a finding) and a file that is not a search page (refused); the reader takes no address and no token; nothing in `corpus/` came from an employer or a customer (C-033).
 5. Phase 3, except the real linking of 3.6: supersession, revisions, dependencies, contradiction, evidence and the query command are structure. 3.6's mechanism is built; what it finds waits.
 6. From Phase 4: the remaining EARS patterns (4.1), the ontology's second ring from Solarpunk (4.2), symbol tables (4.4), constraints as records (4.5).
 7. *Draft:* the first step of Phase 5, the packaging: a clean clone runs the whole chain on the synthetic corpus with nothing from outside this repository, held by a test.

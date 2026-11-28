@@ -42,3 +42,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, Cyberline's roadmap at ea45c8b and today.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · L-020 and roadmap item 2.1, tickets as Jira search pages · Opus
+
+- **Task**: Ghost asked to record that tickets arrive from Jira's API and to rewrite 2.1 with a draft check.
+- **Opened**: `VISION.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/when/plan.md`, `docs/paths/process.md`, `theGhost.md` (its header and end), `docs/journal/J-000-099.md` (its end), `scripts/commit.sh`.
+- **Complaints**: `scripts/commit.sh` refuses at staging with "nothing is staged" when no local `main` branch exists, as in a clone that fetched one branch; the message does not name the cause. `scripts/fast.sh` fails the metrics table after a decision is added until `scripts/metrics.py --write` is run, and the order of a step lists that command only after the journal entry.
+- **Suggestions**: have `scripts/commit.sh` say "no local main: `git branch main origin/main`"; in `docs/paths/process.md`, name `scripts/metrics.py --write` after any change to `theGhost.md` as well.
